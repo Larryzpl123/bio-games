@@ -1,2 +1,2 @@
 [demos](BioGameDemos.html) <br/>
-[petri](petri.html)
+[Petri](petri.html)
